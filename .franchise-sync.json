@@ -1,9 +1,9 @@
 {
   "upstream": "nookmagazineDev/naraipizzeria",
   "ref": "main",
-  "commit": "0612c446afe71eb779237ab8c2ae6123a11c5205",
-  "commitDate": "2026-09-11T07:19:50Z",
-  "syncedAt": "2026-09-13T05:44:23.321Z",
+  "commit": "5f55fc474084e126263a8ec886526c2460d60137",
+  "commitDate": "2026-12-09T09:18:29Z",
+  "syncedAt": "2026-12-09T12:26:16.397Z",
   "files": [
     "components/Franchise.jsx",
     "pages/api/franchise.js",
